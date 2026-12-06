@@ -1,0 +1,5 @@
+# app-ads.txt for the developer website listed on Google Play.
+# Authorizes ad networks to sell ads in this developer's apps.
+# Frostpiece 1.0 shows no ads. When the AdMob account exists, add the line
+# AdMob gives you (Apps > View all apps > app-ads.txt), which looks like:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
